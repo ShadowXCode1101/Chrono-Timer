@@ -4,17 +4,17 @@
 @custom-variant dark (&:is(.dark *));
 
 @font-face {
-  font-family: 'Square Sans Serif 7';
-  src: url('/fonts/SquareSansSerif7-Regular.ttf') format('truetype');
+  font-family: 'Playfair Display SC';
+  src: url('/fonts/PlayfairDisplaySC-Regular.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Clocker';
-  src: url('/fonts/Clocker-Medium.ttf') format('truetype');
-  font-weight: 500;
+  font-family: 'Iceland';
+  src: url('/fonts/Iceland-Regular.ttf') format('truetype');
+  font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
@@ -84,13 +84,13 @@
   --color-foreground: var(--foreground);
   --color-border: var(--border);
   --color-muted-foreground: var(--muted-foreground);
-  --font-sans: 'Square Sans Serif 7', ui-sans-serif, system-ui, sans-serif;
-  --font-display: 'Clocker', 'Square Sans Serif 7', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Playfair Display SC', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Iceland', 'Playfair Display SC', ui-sans-serif, system-ui, sans-serif;
 }
 
 * { box-sizing: border-box; }
 html { background: var(--background); }
-body { margin: 0; background: var(--background); color: var(--foreground); font-family: 'Square Sans Serif 7', ui-sans-serif, system-ui, sans-serif; transition: background .2s, color .2s; }
+body { margin: 0; background: var(--background); color: var(--foreground); font-family: 'Playfair Display SC', ui-sans-serif, system-ui, sans-serif; transition: background .2s, color .2s; }
 button { font: inherit; }
 
 .timer-app { min-height: 100vh; display: flex; background: var(--background); }
@@ -116,16 +116,16 @@ button { font: inherit; }
 .workspace-header { display: flex; align-items: end; border-bottom: 1px solid var(--border); padding-bottom: 27px; }
 h1 { font-size: clamp(32px, 4vw, 54px); letter-spacing: -.05em; line-height: 1; font-weight: 500; margin: 0; }
 .main-panel { max-width: 720px; margin: auto; width: 100%; padding: 68px 0; }
-.timer-display, .simple-time { font-size: clamp(66px, 12vw, 148px); font-weight: 500; letter-spacing: -.02em; line-height: .95; font-variant-numeric: tabular-nums; color: var(--text-strong); font-family: 'Clocker', 'Square Sans Serif 7', ui-sans-serif, system-ui, sans-serif; }
+.timer-display, .simple-time { font-size: clamp(66px, 12vw, 148px); font-weight: 400; letter-spacing: -.02em; line-height: .95; font-variant-numeric: tabular-nums; color: var(--text-strong); font-family: 'Iceland', 'Playfair Display SC', ui-sans-serif, system-ui, sans-serif; }
 .stopwatch-display { display: flex; align-items: baseline; }
-.timer-display-ms { font-size: clamp(24px, 4vw, 48px); font-weight: 500; letter-spacing: -.02em; font-variant-numeric: tabular-nums; color: var(--text-faint); font-family: 'Clocker', 'Square Sans Serif 7', ui-sans-serif, system-ui, sans-serif; margin-left: 4px; }
+.timer-display-ms { font-size: clamp(24px, 4vw, 48px); font-weight: 400; letter-spacing: -.02em; font-variant-numeric: tabular-nums; color: var(--text-faint); font-family: 'Iceland', 'Playfair Display SC', ui-sans-serif, system-ui, sans-serif; margin-left: 4px; }
 .timer-display-button { background: none; border: 0; padding: 0; text-align: left; cursor: pointer; }
 .timer-display-button:disabled { cursor: default; }
 .timer-display-button:not(:disabled):hover .timer-display { color: var(--cyan); }
 .timer-edit { display: flex; align-items: baseline; gap: 6px; }
-.time-field { font-weight: 500; letter-spacing: -.02em; line-height: .95; font-variant-numeric: tabular-nums; color: var(--cyan); background: none; border: 0; border-bottom: 2px solid var(--cyan); padding: 0; text-align: center; font-family: 'Clocker', 'Square Sans Serif 7', ui-sans-serif, system-ui, sans-serif; }
+.time-field { font-weight: 400; letter-spacing: -.02em; line-height: .95; font-variant-numeric: tabular-nums; color: var(--cyan); background: none; border: 0; border-bottom: 2px solid var(--cyan); padding: 0; text-align: center; font-family: 'Iceland', 'Playfair Display SC', ui-sans-serif, system-ui, sans-serif; }
 .time-field:focus { outline: none; }
-.time-sep { font-weight: 500; color: var(--text-subtle); line-height: .95; font-family: 'Clocker', 'Square Sans Serif 7', ui-sans-serif, system-ui, sans-serif; }
+.time-sep { font-weight: 400; color: var(--text-subtle); line-height: .95; font-family: 'Iceland', 'Playfair Display SC', ui-sans-serif, system-ui, sans-serif; }
 .time-field-lg, .time-sep-lg { font-size: clamp(66px, 12vw, 148px); }
 .time-field-lg { width: 1.6ch; }
 .time-field-md, .time-sep-md { font-size: 56px; }
@@ -150,7 +150,7 @@ h1 { font-size: clamp(32px, 4vw, 54px); letter-spacing: -.05em; line-height: 1; 
 .alarm-panel { max-width: 560px; }
 .ringing-banner-wrap { max-width: 720px; margin: 40px auto 0; width: 100%; }
 .ringing-banner { display: flex; justify-content: space-between; align-items: center; background: var(--danger-bg); border: 1px solid var(--danger-border); padding: 20px 22px; margin-bottom: 30px; }
-.ringing-time { font-size: 36px; font-weight: 500; letter-spacing: -.02em; font-variant-numeric: tabular-nums; color: var(--red); font-family: 'Clocker', 'Square Sans Serif 7', ui-sans-serif, system-ui, sans-serif; }
+.ringing-time { font-size: 36px; font-weight: 400; letter-spacing: -.02em; font-variant-numeric: tabular-nums; color: var(--red); font-family: 'Iceland', 'Playfair Display SC', ui-sans-serif, system-ui, sans-serif; }
 .ringing-label { color: var(--text-secondary); font-size: 12px; margin-top: 4px; }
 
 .alarm-row-controls { display: flex; align-items: center; gap: 14px; }
@@ -163,7 +163,7 @@ h1 { font-size: clamp(32px, 4vw, 54px); letter-spacing: -.05em; line-height: 1; 
 .alarm-row-off { opacity: .4; }
 .alarm-row-main { flex: 1; min-width: 0; background: none; border: 0; text-align: left; cursor: pointer; padding: 0; color: inherit; font-family: inherit; }
 .alarm-row-main:hover .alarm-time { color: var(--cyan); }
-.alarm-time { font-size: 36px; font-weight: 500; letter-spacing: -.01em; font-variant-numeric: tabular-nums; font-family: 'Clocker', 'Square Sans Serif 7', ui-sans-serif, system-ui, sans-serif; color: var(--text-strong); }
+.alarm-time { font-size: 36px; font-weight: 400; letter-spacing: -.01em; font-variant-numeric: tabular-nums; font-family: 'Iceland', 'Playfair Display SC', ui-sans-serif, system-ui, sans-serif; color: var(--text-strong); }
 .alarm-meta { font-size: 12px; color: var(--text-secondary); margin-top: 5px; }
 .alarm-empty { color: var(--text-faint); font-size: 13px; padding: 20px 4px; }
 

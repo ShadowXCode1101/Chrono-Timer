@@ -46,10 +46,10 @@ pretty simple.
 
 there are some fonts included too:
 ```text
-public/fonts/SquareSansSerif7-Regular.ttf
-public/fonts/Clocker-Medium.ttf
+public/fonts/PlayfairDisplaySC-Regular.ttf
+public/fonts/Iceland-Regular.ttf
 ```
-Clocker is used for the big timer numbers and the other one is basically for the normal UI.
+Iceland is used for the big timer numbers and Playfair Display SC is basically for the normal UI.
 check the font licenses before distributing the app because apparently fonts have rules too.
 
 ## saving stuff
